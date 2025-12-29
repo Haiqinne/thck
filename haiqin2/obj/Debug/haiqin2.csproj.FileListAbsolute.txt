@@ -1,0 +1,14 @@
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\bin\Debug\haiqin2.exe.config
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\bin\Debug\haiqin2.exe
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\bin\Debug\haiqin2.pdb
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\bin\Debug\Newtonsoft.Json.dll
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\bin\Debug\Newtonsoft.Json.xml
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\obj\Debug\haiqin2.csproj.AssemblyReference.cache
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\obj\Debug\haiqin2.Form1.resources
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\obj\Debug\haiqin2.Properties.Resources.resources
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\obj\Debug\haiqin2.csproj.GenerateResource.cache
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\obj\Debug\haiqin2.csproj.CoreCompileInputs.cache
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\obj\Debug\haiqin2.csproj.Up2Date
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\obj\Debug\haiqin2.exe
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\obj\Debug\haiqin2.pdb
+F:\Tích hợp thế thống phần mềm\ôn cuối kì\haiqin2\obj\Debug\haiqin2.exe.config
